@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduTech</title>
+  <link rel="icon" href="src/images/logo.png" sizes="16x16 32x32" type="image/png">
+  <meta name="description" content="EduMod est une entreprise qui s'interesse a tout ce qui 
+  se lie a la technologie : formation, commande, configuration, installation etc...
+  E-mail: saintanio@gmail.com ">
+  <meta name="author" content="Saintanio ESTIMABLE">
+  <!-- <link rel="stylesheet" href="./src/css/style.css"> -->
+  <link rel="stylesheet" href="./src/css/main.css">
+  <link rel="stylesheet" href="./src/css/more_options.css">
+
+  <head>
+
+  </head>
+
+<body>
+  <header>
+    <nav>
+      <a href="#" id="home" class="active" title="Accueil">&#x1F3E0;</a>
+      <a href="#" id="btn-effectif-classe">&#128203;Effectif</a>
+      <a href="#" id="btn-paiements">&#128176;Paiements</a>
+      <a href="#" id="btn-notes-classe">&#128221;Palmares</a>
+      <a href="#" id="btn-bulletin-classe">&#128220;Bulletins</a>
+      <a href="#" id="btn-decision-classe">&#128218;Decision</a>
+
+      <a href="#" id="exporter">📤Exporter</a>
+      <a href="#" id="importer">📥 Importer</a>
+      <input type="file" id="importFile" accept=".json" style="display: none;">
+
+    </nav>
+    <search>
+      <span class="icon">&#128269;</span>
+      <input type="search" id="recherche" placeholder="Recherche par nom">
+      <button id="login" title="Login">&#128274;</button>
+    </search>
+  </header>
+  <aside>
+    <nav id="menu">
+    </nav>
+  </aside>
+  <main>
+
+    <section>
+      <fieldset id="fieldset" class="notshow">
+        <legend id="frm_entite">Formulaire : </legend>
+        <form id="formulaire" class="triple">
+        </form>
+        <button id="enregistrer" class="notshow">Enregistrer</button>
+      </fieldset>
+    </section>
+    <article>
+      <div id="tableview" class="table-container">
+        <table id="tableau">
+        </table>
+        <div id="pagination" class="pagination"></div>
+      </div>
+    </article>
+  </main>
+
+  <div id="message-box"></div>
+  <footer>saintanio@gmail.com</footer>
+  <script type="module" src="main.js"></script>
+
+</body>
+
+</html>
